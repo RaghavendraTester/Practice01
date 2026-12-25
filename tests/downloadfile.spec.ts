@@ -16,5 +16,5 @@ test("Learn to upload a file",async ({page}) => {
     const [uploadfile]=await Promise.all([page.waitForEvent("filechooser"),page.locator(`//input[@name="file"]`).click()])
     await page.waitForTimeout(2000)
     uploadfile.setFiles(path.join(__dirname,"../Data/luminoscreen.png"))
-    await page.waitForTimeout(5000)
+    await page.waitForTimeout(3000)
 })
